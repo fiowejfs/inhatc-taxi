@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #4B45E5;
+    --color-primary-hover: #403AC9;
+    --color-primary-soft: #EEF0FF;
+    --color-coral: #FF5733;
+    --color-coral-soft: #FDECE8;
+    --color-coral-text: #B93822;
+    --color-emerald: #15803D;
+    --color-emerald-soft: #E6F6EC;
+    --color-canvas: #F5F6FA;
+    --color-card: #FFFFFF;
+    --color-border: #EAECEF;
+  }
+
+  body {
+    font-family: 'Pretendard Variable', 'Pretendard', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

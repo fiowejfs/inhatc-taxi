@@ -1,0 +1,6 @@
+{
+  "name": "인하공전 카풀 (InhaTC N/1)",
+  "description": "인하공전 재학생 전용 실시간 등하교 택시 합승 및 1/N 자동 정산 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
